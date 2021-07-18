@@ -1,3 +1,5 @@
+(This is overcomplicated; I hope to add some dependency properties on both controls to make this easier.)
+
 You can embed the visualizer UI in your own applications:
 
 1. Install the [ParseTreeVisualizer.UI.Standard](https://www.nuget.org/packages/ParseTreeVisualizer.UI.Standard/) NuGet package if you're using [Antlr.Runtime.Standard](https://www.nuget.org/packages/Antlr4.Runtime.Standard/); or the [ParseTreeVisualizer.UI.Legacy](https://www.nuget.org/packages/ParseTreeVisualizer.UI.Legacy/) if you're using the older [Antlr.Runtime](https://www.nuget.org/packages/Antlr4.Runtime/).
