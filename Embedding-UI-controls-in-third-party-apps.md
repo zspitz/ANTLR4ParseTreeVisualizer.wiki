@@ -1,4 +1,4 @@
-(This is overcomplicated; I hope to add some dependency properties on both controls to make this easier.)
+(This is overcomplicated; I hope to [add some dependency properties on both controls](https://github.com/zspitz/ANTLR4ParseTreeVisualizer/issues/61) to make this easier.)
 
 You can embed the visualizer UI in your own applications:
 
